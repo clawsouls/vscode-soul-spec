@@ -2,7 +2,7 @@
   "name": "soul-spec",
   "displayName": "Soul Spec — AI Persona Manager",
   "description": "Browse, install, and manage AI persona packages (Soul Spec) for any LLM framework",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "publisher": "clawsouls",
   "icon": "resources/icon.png",
   "engines": {
